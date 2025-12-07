@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/putrorohmawan/Downloads/mlops-github-runner-iris/mlruns/801107956669598294/6ad511631aa04d8eb960b9b323ddc39a/artifacts
+end_time: 1765108295697
+entry_point_name: ''
+experiment_id: '801107956669598294'
+lifecycle_stage: active
+run_id: 6ad511631aa04d8eb960b9b323ddc39a
+run_name: salty-mouse-92
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1765108293804
+status: 3
+tags: []
+user_id: putrorohmawan
